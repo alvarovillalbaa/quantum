@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "QC-01",
+      "path": "satellite-quantum-links",
+      "question": "How does finite sampling change useful yield under source memory limits?",
+      "module": "links",
+      "metric": "bits/pass",
+      "category": "research",
+      "evidence": "satellite-quantum-links/docs/results"
+    },
+    {
+      "id": "QC-02",
+      "path": "post-quantum-authentication",
+      "question": "When does transcript authentication consume the available time?",
+      "module": "auth",
+      "metric": "ms",
+      "category": "research",
+      "evidence": "post-quantum-authentication/docs/results"
+    },
+    {
+      "id": "QC-03",
+      "path": "quantum-network-optimization",
+      "question": "Does planning with signature delay improve timely service?",
+      "module": "network",
+      "metric": "fraction of demand",
+      "category": "research",
+      "evidence": "quantum-network-optimization/docs/results"
+    },
+    {
+      "id": "QC-04",
+      "path": "quantum-resource-estimation",
+      "question": "When do additional source memory and bandwidth change priority?",
+      "module": "resources",
+      "metric": "fraction per cost unit",
+      "category": "research",
+      "evidence": "quantum-resource-estimation/docs/results"
+    },
+    {
+      "id": "QP-01",
+      "path": "photonic-noise",
+      "question": "Which measurements distinguish equal marginal noise channels?",
+      "module": "noise",
+      "metric": "correlation",
+      "category": "research",
+      "evidence": "photonic-noise/docs/results"
+    },
+    {
+      "id": "QP-02",
+      "path": "quantum-experiment-discovery",
+      "question": "Which two-photon experiment gives the most information under loss?",
+      "module": "discovery",
+      "metric": "information per photon",
+      "category": "research",
+      "evidence": "quantum-experiment-discovery/docs/results"
+    },
+    {
+      "id": "QP-03",
+      "path": "adaptive-quantum-control",
+      "question": "Does adaptive calibration reduce future polarization error?",
+      "module": "control",
+      "metric": "error probability",
+      "category": "research",
+      "evidence": "adaptive-quantum-control/docs/results"
+    },
+    {
+      "id": "QP-04",
+      "path": "quantum-physical-laws",
+      "question": "Do reduced laws predict control gains on unseen regimes?",
+      "module": "laws",
+      "metric": "prediction error",
+      "category": "research",
+      "evidence": "quantum-physical-laws/docs/results"
+    },
+    {
+      "id": "H-01",
+      "path": "autonomous-science",
+      "question": "What does sharing experimental evidence buy at fixed evaluation cost?",
+      "module": "science",
+      "metric": "validation score",
+      "category": "research",
+      "evidence": "autonomous-science/docs/results"
+    }
+  ]
+}

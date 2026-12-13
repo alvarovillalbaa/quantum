@@ -1,0 +1,38 @@
+{
+  "id": "optics-v1",
+  "purpose": "Exploratory synthetic model and paired tests in held-out simulator families",
+  "pilot_seed": 420067,
+  "search_seed": 631570,
+  "pilot_n": 96,
+  "search_n": 128,
+  "confirm_cap": 512,
+  "targets": {
+    "control": 0.003,
+    "network": 0.05
+  },
+  "splits": {
+    "pilot": "telegraph",
+    "search": "telegraph",
+    "confirm": "renewal",
+    "replicate": "variable"
+  },
+  "fixed": [
+    "periodic",
+    "front"
+  ],
+  "adaptive": [
+    "adaptive",
+    "burst"
+  ],
+  "slots": 64,
+  "pilots": 16,
+  "passes": 4,
+  "stations": 3,
+  "demands": [
+    180000,
+    240000,
+    320000
+  ],
+  "alpha": 0.05,
+  "paid_usd": 0
+}

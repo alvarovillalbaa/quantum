@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUANTUM · The cost of the last signature</title>
+<style>
+*{box-sizing:border-box} body{margin:0 auto;padding:5vw 5vw 3rem;max-width:920px;
+background:#f9f8f3;color:#132b38;font:17px/1.53 system-ui,sans-serif} header,footer{border-top:2px solid;
+padding-top:1rem;font:600 .78rem/1.5 monospace;letter-spacing:.08em} h1,h2{font:normal clamp(2.4rem,6.6vw,4.4rem)/1.04 Georgia,serif;
+letter-spacing:-.04em;margin:.55em 0 .4em} h2{font-size:clamp(1.7rem,4vw,2.4rem)} p{max-width:69ch}
+section,article{margin:1rem 0 2rem;border-top:1px solid #bac9c8} label{display:inline-block;cursor:pointer;border:1px solid #aebebe;padding:.4rem .8rem}
+input{position:absolute;opacity:0}input:focus-visible+label{outline:3px solid #b23c28}input:checked+label{background:#163749;color:white}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:clamp(.8rem,2.5vw,1.02rem)}
+th,td{text-align:left;border-bottom:1px solid #cad4d2;padding:.7rem .18rem}small{display:block;font-weight:400}
+b{display:block;height:.5rem;background:#899dac;margin-bottom:.3rem}td:nth-child(3) b{background:#007668}
+td:last-child,strong{font-weight:650;color:#006658} a{color:inherit}
+@media screen{#first:checked~#replicate,#second:checked~#confirm{display:none}}
+@media print{input,label{display:none} section,article{break-inside:avoid}}
+</style>
+<header>QUANTUM &nbsp; / &nbsp; STUDIES 01–02 &nbsp; / &nbsp; 13 DEC 2026</header>
+<h1>The cost of the last signature</h1>
+<p>When a satellite pass looks attractive but leaves too little time to authenticate
+its result, the scheduler can waste the contact. Planning for the delay helped
+mostly under tight deadlines. Both strategies required the same signatures.</p>
+<input type="radio" name="cohort" id="first" checked><label for="first">Confirmation</label>
+<input type="radio" name="cohort" id="second"><label for="second">Replication</label>
+<section id="confirm"><h2>Shared weather across stations</h2>
+    <p>Mean demand served by deadline. Each bar spans a scale of 0–50%.</p>
+    <table><thead><tr><th>Link</th><th>Blind</th><th>Aware</th><th>Δ pp</th></tr></thead>
+    <tbody><tr><th>All episodes<small>n = 64</small></th><td><b style="width:66.099%"></b>33.05%</td><td><b style="width:69.189%"></b>34.59%</td><td>+1.54</td></tr><tr><th>Tight<small>n = 22</small></th><td><b style="width:34.805%"></b>17.40%</td><td><b style="width:41.937%"></b>20.97%</td><td>+3.57</td></tr><tr><th>Fast<small>n = 26</small></th><td><b style="width:79.190%"></b>39.60%</td><td><b style="width:80.762%"></b>40.38%</td><td>+0.79</td></tr><tr><th>Deferred<small>n = 16</small></th><td><b style="width:87.857%"></b>43.93%</td><td><b style="width:87.857%"></b>43.93%</td><td>+0.00</td></tr></tbody></table>
+    <p>Paired difference <strong>+1.54 pp</strong>
+    · 95% interval 0.33 to 2.76 pp · Holm p = 0.0252</p>
+    </section>
+<section id="replicate"><h2>Independent station weather</h2>
+    <p>Mean demand served by deadline. Each bar spans a scale of 0–50%.</p>
+    <table><thead><tr><th>Link</th><th>Blind</th><th>Aware</th><th>Δ pp</th></tr></thead>
+    <tbody><tr><th>All episodes<small>n = 64</small></th><td><b style="width:67.129%"></b>33.56%</td><td><b style="width:70.039%"></b>35.02%</td><td>+1.45</td></tr><tr><th>Tight<small>n = 25</small></th><td><b style="width:45.787%"></b>22.89%</td><td><b style="width:52.436%"></b>26.22%</td><td>+3.32</td></tr><tr><th>Fast<small>n = 26</small></th><td><b style="width:77.482%"></b>38.74%</td><td><b style="width:78.252%"></b>39.13%</td><td>+0.38</td></tr><tr><th>Deferred<small>n = 13</small></th><td><b style="width:87.464%"></b>43.73%</td><td><b style="width:87.464%"></b>43.73%</td><td>+0.00</td></tr></tbody></table>
+    <p>Paired difference <strong>+1.45 pp</strong>
+    · 95% interval 0.50 to 2.41 pp · Holm p = 0.0058</p>
+    </section>
+<p>These simulated episodes use published pass yields and imposed deadline slack.
+The matched blind planner ignores serialization time when choosing a station.
+The aware planner did not consistently beat a simpler greedy rule.</p>
+<article><h2>When does a joint measurement help?</h2>
+<p>With one pair, two readouts tied. With 128 independent pairs, the ideal singlet
+readout could operate at about 22% of the product probe’s coincidence efficiency
+and still match its error rate in this model.</p>
+<table><thead><tr><th>Pairs</th><th>Product error</th><th>Singlet error</th><th>Break-even</th></tr></thead>
+<tbody><tr><th>1</th><td>47.01%</td><td>47.01%</td><td>100.0%</td></tr><tr><th>16</th><td>37.40%</td><td>23.04%</td><td>31.8%</td></tr><tr><th>128</th><td>18.18%</td><td>2.56%</td><td>22.0%</td></tr></tbody></table>
+<p>The error columns assume equal detector throughput. Break-even shows relative
+pair efficiency. The example uses a rotation of 0.26 radians, correlation 0.86
+and per-photon efficiency 75%. This comparison changes both preparation and readout.</p>
+</article><footer>SIMULATIONS · <a href="findings.md">METHODS &amp; LIMITS</a> ·
+<a href="../literature/sources.md">DATA SOURCES</a></footer></html>
