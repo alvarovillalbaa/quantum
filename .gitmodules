@@ -1,0 +1,27 @@
+[submodule "satellite-quantum-links"]
+	path = satellite-quantum-links
+	url = ../satellite-quantum-links.git
+[submodule "post-quantum-authentication"]
+	path = post-quantum-authentication
+	url = ../post-quantum-authentication.git
+[submodule "quantum-network-optimization"]
+	path = quantum-network-optimization
+	url = ../quantum-network-optimization.git
+[submodule "quantum-resource-estimation"]
+	path = quantum-resource-estimation
+	url = ../quantum-resource-estimation.git
+[submodule "photonic-noise"]
+	path = photonic-noise
+	url = ../photonic-noise.git
+[submodule "quantum-experiment-discovery"]
+	path = quantum-experiment-discovery
+	url = ../quantum-experiment-discovery.git
+[submodule "adaptive-quantum-control"]
+	path = adaptive-quantum-control
+	url = ../adaptive-quantum-control.git
+[submodule "quantum-physical-laws"]
+	path = quantum-physical-laws
+	url = ../quantum-physical-laws.git
+[submodule "autonomous-science"]
+	path = autonomous-science
+	url = ../autonomous-science.git

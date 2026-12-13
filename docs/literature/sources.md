@@ -15,8 +15,8 @@
 The archive had 462,957 bytes. Its MD5 matched the published
 `840ea08bf010513ead020cfc4adb8331`. Its observed SHA-256 was
 `6f287876626049693e106bd707d3847a37284a6e9125b9ea2f5dd85705b222bd`.
-The [extractor](../../satellite-quantum-links/reference.py) selected all 40 rows
-per memory setting. The [data](../../satellite-quantum-links/fig5a.json)
+The [extractor](https://github.com/alvarovillalbaa/satellite-quantum-links/blob/fa7141ae113d486c26dbb0fcfce16018e6b96d27/reference.py) selected all 40 rows
+per memory setting. The [data](https://github.com/alvarovillalbaa/satellite-quantum-links/blob/fa7141ae113d486c26dbb0fcfce16018e6b96d27/fig5a.json)
 carry the attribution and source digest. No archive or satellite telemetry
 is stored. All visibility schedules, weather, residual slack, pilot efficiencies
 and demands were generated locally. A novelty review remains open.

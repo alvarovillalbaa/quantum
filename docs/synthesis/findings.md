@@ -39,12 +39,12 @@ normal approximation. Both means fell below the five-point planning effect.
 The signature-aware planner delivered **34.59%** and **35.02%** of fixed
 demand, against 33.05% and 33.56% for the matched delay-blind planner.
 Greedy service was 34.97% and 34.97%. The exact hindsight bounds were
-37.38% and 39.27%. See the [first](../../quantum-network-optimization/docs/results/optics-v1/confirm.json)
-and [second](../../quantum-network-optimization/docs/results/optics-v1/replicate.json)
+37.38% and 39.27%. See the [first](https://github.com/alvarovillalbaa/quantum-network-optimization/blob/344de7fb840bcb74e130941759bb2e1e40b4d418/docs/results/optics-v1/confirm.json)
+and [second](https://github.com/alvarovillalbaa/quantum-network-optimization/blob/344de7fb840bcb74e130941759bb2e1e40b4d418/docs/results/optics-v1/replicate.json)
 episode tables. Timing regimes are imposed stress tests. Their frequencies
 do not estimate operational traffic.
 
-The [local OpenSSL run](../../post-quantum-authentication/docs/results/optics-v1/foundation.json)
+The [local OpenSSL run](https://github.com/alvarovillalbaa/post-quantum-authentication/blob/bf88cd5c3fedb542250ec9ded12cbb4279e0985e/docs/results/optics-v1/foundation.json)
 verified nine ML-DSA-65 signatures, each 3,309 bytes, and rejected an altered
 message. A pair takes 529.44 ms to serialize at 100 kb/s and 52.944 ms at
 1 Mb/s. Median local wall times were 7.35 ms to sign and 6.13 ms to verify,
@@ -52,7 +52,7 @@ including process startup. Only serialization enters the primary comparison.
 
 ### Where modeling could have misled us
 
-The [idealized optical model](../../satellite-quantum-links/docs/results/optics-v1/foundation.json)
+The [idealized optical model](https://github.com/alvarovillalbaa/satellite-quantum-links/blob/fa7141ae113d486c26dbb0fcfce16018e6b96d27/docs/results/optics-v1/foundation.json)
 reversed 33 of 5,151 simulated rankings after a finite-sample penalty. It
 also predicted positive yield in all 16 cases where the published simulation
 returned zero. The mean absolute discrepancy across 120 rows was 271,192
@@ -61,7 +61,7 @@ attributing this discrepancy to any single factor. We used the original
 decoy-state simulation entries for scheduling. The physics-to-link transfer
 through residual error remains a separate sensitivity calculation.
 
-The [resource comparison](../../quantum-resource-estimation/docs/results/optics-v1/search.json)
+The [resource comparison](https://github.com/alvarovillalbaa/quantum-resource-estimation/blob/acdb97866e56efabaaa77d6df0e39ef0ba3403d7/docs/results/optics-v1/search.json)
 gave a 23.78-point gain for doubling memory and 6.30 points for tenfold
 bandwidth under the fixed search scenarios. With memory costing four times
 as much, the choice changed to bandwidth. The aggregate choice under that
@@ -70,25 +70,25 @@ feasible. No real procurement prices or flight data were used.
 
 ### What the physics projects found
 
-The [noise study](../../photonic-noise/docs/results/optics-v1/foundation.json)
+The [noise study](https://github.com/alvarovillalbaa/photonic-noise/blob/8b202b7a2698c9cf5b3373f44ab522e4678faea8/docs/results/optics-v1/foundation.json)
 gave nearly identical horizontal/vertical error rates around 6.6% for two
 channels. Adjacent diagonal outcomes had a mean product of −0.014 for
 independent signs and +0.200 under persistence. A [72-case independent calculation](../../evaluation/docs/results/optics-v1/foundation.json)
 matched the analytical expectation to within 1.2 × 10⁻¹⁶.
 These are classical temporal correlations in rotations of qubits.
 
-The [measurement search](../../quantum-experiment-discovery/docs/results/optics-v1/foundation.json)
+The [measurement search](https://github.com/alvarovillalbaa/quantum-experiment-discovery/blob/72428f20e625b68ae399c1e52aa1cc669bc93b37/docs/results/optics-v1/foundation.json)
 selected a 45° analyzer and the shortest lag among 36 designs. Its analyzer
 fed the calibration study. The burst rule won development by a small margin
-but did not repeat that gain in the two [challenge](../../adaptive-quantum-control/docs/results/optics-v1/confirm.json)
-[cohorts](../../adaptive-quantum-control/docs/results/optics-v1/replicate.json).
-Selection among three [predictive formulas](../../quantum-physical-laws/docs/results/optics-v1/search.json)
+but did not repeat that gain in the two [challenge](https://github.com/alvarovillalbaa/adaptive-quantum-control/blob/1545ce5b1af2d34052d28a7803da16d13dcda5f5/docs/results/optics-v1/confirm.json)
+[cohorts](https://github.com/alvarovillalbaa/adaptive-quantum-control/blob/1545ce5b1af2d34052d28a7803da16d13dcda5f5/docs/results/optics-v1/replicate.json).
+Selection among three [predictive formulas](https://github.com/alvarovillalbaa/quantum-physical-laws/blob/c2df74bf6b70f8e3924862cdfebdfb50dec1cca1/docs/results/optics-v1/search.json)
 reduced held-regime RMSE for the burst gain from 0.0198 to 0.0164 in development.
 The largest errors occurred at high persistence. No universal law is established.
 
 ### Sharing findings
 
-In [24 offline search trials](../../autonomous-science/docs/results/optics-v1/search.json)
+In [24 offline search trials](https://github.com/alvarovillalbaa/autonomous-science/blob/40abbd325b768c9e08a5d9a004b46707f91edecf/docs/results/optics-v1/search.json)
 the cooperative procedure scored 33.11% service versus 31.91% for the isolated
 procedure, 33.04% for competing proposals and 32.01% for centralized selection.
 Every procedure received twelve logical queries. The trials shared validation
@@ -100,14 +100,14 @@ better science. That question requires independently randomized research tasks.
 1. **Explicit weather branches.** A new finite-horizon planner considered
    successful and failed contacts separately. With accurate forecasts it
    improved expected service over greedy by 0.214, 0.216 and 0.162 points
-   in [telegraph](../../quantum-network-optimization/docs/results/optics-v2/telegraph.json),
-   [renewal](../../quantum-network-optimization/docs/results/optics-v2/renewal.json)
-   and [variable](../../quantum-network-optimization/docs/results/optics-v2/variable.json)
+   in [telegraph](https://github.com/alvarovillalbaa/quantum-network-optimization/blob/344de7fb840bcb74e130941759bb2e1e40b4d418/docs/results/optics-v2/telegraph.json),
+   [renewal](https://github.com/alvarovillalbaa/quantum-network-optimization/blob/344de7fb840bcb74e130941759bb2e1e40b4d418/docs/results/optics-v2/renewal.json)
+   and [variable](https://github.com/alvarovillalbaa/quantum-network-optimization/blob/344de7fb840bcb74e130941759bb2e1e40b4d418/docs/results/optics-v2/variable.json)
    batches of 256 episodes each. With probabilities deliberately inverted,
    the differences were +0.039, −0.076 and −0.024 points. Accurate-model
    dominance follows from the optimization. Its small magnitude and
    sensitivity to forecast errors are the relevant results.
-2. **Exact pair discrimination.** Across [72 cases](../../quantum-experiment-discovery/docs/results/optics-v2/crossover.json)
+2. **Exact pair discrimination.** Across [72 cases](https://github.com/alvarovillalbaa/quantum-experiment-discovery/blob/72428f20e625b68ae399c1e52aa1cc669bc93b37/docs/results/optics-v2/crossover.json)
    the new solver integrated over lost pairs and binomial readout counts.
    At θ = 0.26 rad, ρ = 0.86 and photon efficiency 0.75 the one-pair error
    tied at 47.01%. For 128 independent pairs, error was 18.18% for local

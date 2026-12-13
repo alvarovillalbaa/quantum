@@ -1,8 +1,12 @@
 # Operating the quantum laboratory
 
-This directory coordinates local project folders. Each project owns its model, tests,
+This repository coordinates nine pinned submodules. Each project owns its model, tests,
 limits and results. The separate evaluation directory owns the reference checks
 and statistics. Start with README.md, research-workspace.json and the active protocol.
+
+Check the coordinator and affected child repositories for work before editing.
+Follow docs/architecture/repositories.md for ownership and pin updates. Keep
+child changes in their owning repository and preserve the frozen input paths.
 
 - Run only in active sessions. No background scheduling, remote publication or paid services.
 - Use Python 3.12 with -B for the small experiment. Before any installation or

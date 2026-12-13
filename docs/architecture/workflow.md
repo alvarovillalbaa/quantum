@@ -1,8 +1,9 @@
 # Operating an active research session
 
-The [quantum repository](https://github.com/alvarovillalbaa/quantum) contains
-the coordinator and all nine project directories. Run commands at the root
-of the checkout. All paths in receipts are relative to that directory.
+The [quantum repository](https://github.com/alvarovillalbaa/quantum) pins
+nine [independent project repositories](repositories.md) as Git submodules.
+Initialize them using the [checkout instructions](../../README.md#get-the-connected-projects).
+Run commands at the coordinator root. Receipt paths are relative to that directory.
 
 ## Execution
 
@@ -11,8 +12,8 @@ can be replayed offline. New foundation measurements require an OpenSSL
 with ML-DSA-65 and a POSIX host with /dev/stdin.
 
 ```sh
-python3.12 -B scripts/lab.py status
 python3.12 -B scripts/check.py
+python3.12 -B scripts/lab.py status
 python3.12 -B scripts/lab.py verify
 python3.12 -B evaluation/audit.py
 python3.12 -B scripts/followup.py --verify
