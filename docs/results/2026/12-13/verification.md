@@ -1,6 +1,6 @@
 # Verification on 13 December 2026
 
-[Reproduction commands](../architecture/workflow.md) · [Study outcomes](../synthesis/findings.md)
+[Reproduction commands](../../../architecture/workflow.md) · [Study outcomes](../../../synthesis/findings.md)
 
 | Check | Outcome |
 |---|---|
@@ -13,7 +13,7 @@
 | Git whitespace | Root has no Git history. Checked individual files using git diff --no-index --check against /dev/null |
 | Storage Guard | 0.2 GiB free, 38.0 GiB needed with reserve. No installations, external simulator execution or environment creation |
 
-The [independent audit](../../evaluation/audit.py) reconstructed the opportunity
+The [independent audit](../../../../evaluation/audit.py) reconstructed the opportunity
 matrices from saved seeds and propagated sets of attainable residual demands.
 There were 338 clear, positive and timely opportunities and 88 missed in
 confirmation. Replication had 297 and 93 respectively. This checks availability,
@@ -25,8 +25,8 @@ matrix digest covers the concatenated cohort list serialized as compact JSON.
 
 | Object | SHA-256 |
 |---|---|
-| [V1 last receipt](optics-v1/replicate.json) | `25cc0d36a9921401a1e2d8b02dd0c67c07e52bfdec592dc81ca2341ef33082d2` |
-| [V2 manifest](optics-v2/summary.json) | `fad55c0c26c271128dd38a16d6240a709f63e986d99986be0f258710fbe4ca99` |
+| [V1 last receipt](../../optics-v1/replicate.json) | `25cc0d36a9921401a1e2d8b02dd0c67c07e52bfdec592dc81ca2341ef33082d2` |
+| [V2 manifest](../../optics-v2/summary.json) | `fad55c0c26c271128dd38a16d6240a709f63e986d99986be0f258710fbe4ca99` |
 | Independent opportunity matrices | `80d171319ca61652c842217cfb8e194a45642c1f404208964b7f0892455b5c8a` |
 | AI experiment-kit input_lock.py | `4929ed590bcfb18c8ef25f1eb2429a969474e7b95e46a8cbdec35d8d9bb755c6` |
 | AI experiment-kit records.py | `6b7134ee10f135981aee80c59d57eede7ecc48bd91d174044da7c852521be944` |

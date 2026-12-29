@@ -49,7 +49,7 @@ python3.12 -B scripts/followup.py --verify
 python3.12 -B scripts/brief.py
 ```
 
-These checks use the Python standard library. See the [verification record](docs/results/verification-2026-12-13.md)
+These checks use the Python standard library. See the [verification record](docs/results/2026/12-13/verification.md)
 for exact results and pending validation. The [registry](research-workspace.json)
 maps owners. [Optics v1](docs/hypotheses/optics-v1.md) specifies the hypotheses
 and [optics v2](docs/hypotheses/optics-v2.md) describes the follow-ups.
@@ -59,3 +59,5 @@ are ordered by what the results can support.
 The research runs during active sessions. The coordinator preserves original
 attempts, seeds, observations and code identities. The lab has no unattended
 jobs, paid services or dependency on a remote control plane.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
